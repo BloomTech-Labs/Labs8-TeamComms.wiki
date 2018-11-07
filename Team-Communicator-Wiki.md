@@ -1,5 +1,4 @@
-![](https://i.imgur.com/yjskeji.png)
-
+![](https://i.imgur.com/0gAQaf7.png)
 
 ## A web app that helps distributed or remote teams communicate questions and stay in sync.
 
