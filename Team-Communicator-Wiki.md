@@ -1,4 +1,4 @@
-![test](https://imgur.com/yjskeji)
+[Imgur](https://i.imgur.com/yjskeji.png)
 
 
 ## A web app that helps distributed or remote teams communicate questions and stay in sync.
