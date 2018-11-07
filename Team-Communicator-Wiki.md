@@ -40,10 +40,10 @@ Styled-Components
 
 ### Backend
 Heroku
-Knex
-Argon2 (instead of bcrypt) or ?
+Mongoose
+pbkdf2
 Node/Express
-Postgres
+MongoDb
 
 
 ###API's
