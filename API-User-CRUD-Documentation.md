@@ -36,7 +36,7 @@ Register a User if the username does not already exist. Usernames must be unique
         "phone_number": 1234567890,
         "organization": "Organization LLC",
         "premium": false,
-        "active": true
+        "is_active": true
 }
 ```
 ### Error Response
@@ -78,7 +78,7 @@ Login a User and returns a token for User.
         "phone_number": 1234567890,
         "organization": "Organization LLC",
         "premium": false,
-        "active": true
+        "is_active": true
 }
 ```
 ### Error Response
@@ -106,7 +106,7 @@ Update a User if a User is logged in and authenticated with token.
     "phone_number": 1234567890,
     "email": "testemail@email.com",
     "organization": "Organization LLC",
-    "active": true
+    "is_active": true
 }
 ```
 
@@ -125,7 +125,7 @@ Update a User if a User is logged in and authenticated with token.
         "phone_number": 1234567890,
         "organization": "Organization LLC",
         "premium": false,
-        "active": true
+        "is_active": true
 }
 ```
 ### Error Response
