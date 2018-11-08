@@ -1,5 +1,5 @@
 # Register User
-Register a User if a User does not already exist. Usernames must be unique.
+Register a User if the username does not already exist. Usernames must be unique.
 
 **URL** : `/api/users/register`
 
