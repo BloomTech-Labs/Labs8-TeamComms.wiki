@@ -23,7 +23,7 @@ REgister a User if a User does not already exist. Usernames must be unique.
 ### Success Response
 **Condition** : If everything is OK and a User didn't exist.
 
-**Code** : 201 CREATED
+**Code** : 200
 
 **Content example** 👍 
 
@@ -38,3 +38,48 @@ REgister a User if a User does not already exist. Usernames must be unique.
         "premium": false
 }
 ```
+### Error Response
+**Condition** : If fields are missed.
+
+**Code** : 400 BAD REQUEST
+
+***
+
+## Login User
+Login a User and returns a token for User.
+
+**URL** : `/api/users/login`
+
+**Method** : `POST`
+
+**Data example** All fields must be sent.
+
+```json
+{
+    "username": "jerry",
+    "password": "password123",
+}
+```
+
+### Success Response
+**Condition** : If everything is OK and a User didn't exist.
+
+**Code** : 200
+
+**Content example** 👍 
+
+```
+{
+    "token": 123aBc456DfG123aBc456DfG123aBc456DfG123aBc456DfG123aBc456DfG,
+    "user": {
+        "username": "jerry",
+        "email": "testemail@email.com",
+        "phone_number": 1234567890,
+        "organization": "Organization LLC",
+        "premium": false
+}
+```
+### Error Response
+**Condition** : If 'username' and 'password' combination is wrong.
+
+**Code** : 400 BAD REQUEST
