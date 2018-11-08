@@ -1,4 +1,3 @@
-# API Documentation
 ## Register User
 REgister a User if a User does not already exist. Usernames must be unique.
 
