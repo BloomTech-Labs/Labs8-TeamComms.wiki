@@ -35,7 +35,8 @@ Register a User if the username does not already exist. Usernames must be unique
         "email": "testemail@email.com",
         "phone_number": 1234567890,
         "organization": "Organization LLC",
-        "premium": false
+        "premium": false,
+        "active": true
 }
 ```
 ### Error Response
@@ -76,7 +77,8 @@ Login a User and returns a token for User.
         "email": "testemail@email.com",
         "phone_number": 1234567890,
         "organization": "Organization LLC",
-        "premium": false
+        "premium": false,
+        "active": true
 }
 ```
 ### Error Response
@@ -103,7 +105,8 @@ Update a User if a User is logged in and authenticated with token.
     "password": "password123",
     "phone_number": 1234567890,
     "email": "testemail@email.com",
-    "organization": "Organization LLC"
+    "organization": "Organization LLC",
+    "active": true
 }
 ```
 
@@ -121,10 +124,16 @@ Update a User if a User is logged in and authenticated with token.
         "email": "testemail@email.com",
         "phone_number": 1234567890,
         "organization": "Organization LLC",
-        "premium": false
+        "premium": false,
+        "active": true
 }
 ```
 ### Error Response
 **Condition** : If error updating or authenticating User.
 
 **Code** : 401
+
+***
+
+# Delete/Inactivate User
+To delete a User, use the above `Edit User` endpoint and change `active: false`.
