@@ -1,5 +1,5 @@
-## Register User
-REgister a User if a User does not already exist. Usernames must be unique.
+# Register User
+Register a User if a User does not already exist. Usernames must be unique.
 
 **URL** : `/api/users/register`
 
@@ -45,7 +45,7 @@ REgister a User if a User does not already exist. Usernames must be unique.
 
 ***
 
-## Login User
+# Login User
 Login a User and returns a token for User.
 
 **URL** : `/api/users/login`
@@ -82,4 +82,49 @@ Login a User and returns a token for User.
 ### Error Response
 **Condition** : If 'username' and 'password' combination is wrong.
 
-**Code** : 400 BAD REQUEST
+**Code** : 401
+
+***
+
+# Update User
+Update a User if a User is logged in and authenticated with token.
+
+**URL** : `/api/users/edit`
+
+**Method** : `PUT`
+
+**Data example** All fields are optional.
+
+*Header* : Pass token in header with a key of "auth"
+
+```json
+{
+    "username": "jerry",
+    "password": "password123",
+    "phone_number": 1234567890,
+    "email": "testemail@email.com",
+    "organization": "Organization LLC"
+}
+```
+
+### Success Response
+**Condition** : If user is authenticated and everything is updated successfully.
+
+**Code** : 200
+
+**Content example** 👍 
+
+```
+{
+    "user": {
+        "username": "jerry",
+        "email": "testemail@email.com",
+        "phone_number": 1234567890,
+        "organization": "Organization LLC",
+        "premium": false
+}
+```
+### Error Response
+**Condition** : If error updating or authenticating User.
+
+**Code** : 401
